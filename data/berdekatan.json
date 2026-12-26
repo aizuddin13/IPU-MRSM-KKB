@@ -1,11 +1,11 @@
 {
- "dikemaskini": "2026-12-26T04:00:00+08:00",
+ "dikemaskini": "2026-12-26T09:00:00+08:00",
  "sumber": "APIMS, Jabatan Alam Sekitar",
  "rujukan": "CA14A",
  "julat": {
-  "min": 41,
-  "maks": 56,
-  "purata": 48
+  "min": 40,
+  "maks": 55,
+  "purata": 46
  },
  "stesen": [
   {
@@ -16,7 +16,7 @@
    "ipu": 41,
    "kategori": "Baik",
    "pencemar": "PM2.5",
-   "masa": "2026-12-26T04:00:00"
+   "masa": "2026-12-26T09:00:00"
   },
   {
    "nama": "Batu Muda",
@@ -26,37 +26,37 @@
    "ipu": 43,
    "kategori": "Baik",
    "pencemar": "PM2.5",
-   "masa": "2026-12-26T04:00:00"
+   "masa": "2026-12-26T09:00:00"
   },
   {
    "nama": "Petaling Jaya",
    "id": "CA19B",
    "negeri": "Selangor",
    "jarak": 48,
-   "ipu": 52,
+   "ipu": 53,
    "kategori": "Sederhana",
    "pencemar": "PM2.5",
-   "masa": "2026-12-26T04:00:00"
+   "masa": "2026-12-26T09:00:00"
   },
   {
    "nama": "Cheras",
    "id": "CA16W",
    "negeri": "WP Kuala Lumpur",
    "jarak": 51,
-   "ipu": 56,
+   "ipu": 55,
    "kategori": "Sederhana",
    "pencemar": "PM2.5",
-   "masa": "2026-12-26T04:00:00"
+   "masa": "2026-12-26T09:00:00"
   },
   {
    "nama": "Kuala Selangor",
    "id": "CA18B",
    "negeri": "Selangor",
    "jarak": 52,
-   "ipu": 49,
+   "ipu": 40,
    "kategori": "Baik",
    "pencemar": "PM2.5",
-   "masa": "2026-12-26T04:00:00"
+   "masa": "2026-12-26T09:00:00"
   }
  ]
 }
