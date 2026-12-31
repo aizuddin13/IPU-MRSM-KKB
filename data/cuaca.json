@@ -1,6 +1,6 @@
 {
  "lokasi": "Kuala Kubu Bharu",
- "dikemaskini": "2026-12-31T07:47:43+08:00",
+ "dikemaskini": "2026-12-31T14:52:41+08:00",
  "sumber": "MET Malaysia melalui data.gov.my",
  "ramalan": [
   {
@@ -18,20 +18,20 @@
    "tarikh": "2027-01-01",
    "hari": "Jumaat",
    "ringkasan": "Ribut petir",
-   "ringkasan_bila": "Petang",
+   "ringkasan_bila": "Petang dan malam",
    "pagi": "Tiada hujan",
    "petang": "Ribut petir",
-   "malam": "Tiada hujan",
+   "malam": "Hujan",
    "suhu_min": 23,
    "suhu_maks": 32
   },
   {
    "tarikh": "2027-01-02",
    "hari": "Sabtu",
-   "ringkasan": "Hujan",
-   "ringkasan_bila": "Malam",
+   "ringkasan": "Ribut petir",
+   "ringkasan_bila": "Petang dan malam",
    "pagi": "Tiada hujan",
-   "petang": "Tiada hujan",
+   "petang": "Ribut petir",
    "malam": "Hujan",
    "suhu_min": 23,
    "suhu_maks": 32
